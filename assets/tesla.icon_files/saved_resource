@@ -1,0 +1,43 @@
+
+var ftGUID_9347070="6719E25F1A4B76";
+var ftConfID_9347070="0";
+var ftParams_9347070="ftx=&fty=&ftadz=&ftscw=&ft_custom=&ftOBA=1&ft_ifb=1&ft_domain=uxwing.com&ft_agentEnv=0&ft_referrer=https%3A%2F%2Fuxwing.com%2Ftesla-icon%2F&gdpr=&gdpr_consent=&us_privacy=${US_PRIVACY}&bundle_id=&ft_partnerimpid=ABAjH0jn--x0PU5rqI60wBvHieqe&pub_id=1&site_url=https://uxwing.com/tesla-icon/&sup_platform=1&cachebuster=552750.6929304971";
+var ftKeyword_9347070="";
+var ftCustom_9347070="";
+var ftSection_9347070="";
+var ftSegment_9347070="";
+var ftSegmentList_9347070=[];
+var ftRuleMatch_9347070="0";
+var ftTimestamp_9347070="1781795171";
+var ftGeoC2_9347070="za";
+var ftGeoState_9347070="mp";
+var ftGeoCity_9347070="evander";
+var ftISP_9347070="telkom sa ltd.";
+var ftSpeed_9347070="mobile";
+var ftConnType_9347070="mobile";
+var ftDMA_9347070="-1";
+var ftLong_9347070="29.11";
+var ftLat_9347070="-26.47";
+var ftPostal_9347070="2260";
+var ftTimeZone_9347070="+200";
+var ftMobileCarrier_9347070="telkom";
+var ftImp9347070 = {};
+ftImp9347070.privacy = "x";
+ftImp9347070.guidAge = "24";
+ftImp9347070.impID = "0E18A8F7-910B-B275-0EDE-1F3B4499BDD6";
+ftImp9347070.duid = "FT:6719E25F1A4B76";
+
+ftImp9347070.ft_tpplid = "";
+ftImp9347070.ft_c = {};
+ftImp9347070.gdpr = "";
+ftImp9347070.gdpr_consent = "";
+ftImp9347070.gdpr_pd = "";
+ftImp9347070.oob_consent = "";
+ftImp9347070.gdprStoredConsent = "";
+ftImp9347070.us_privacy = "!!US_PRIVACY!";
+ftImp9347070.gpc = "";
+
+var ftCreativeId_9347070 = "6186442";
+document.write('<scr'+'ipt src="https://ajs-assets.ftstatic.com/ftUtils.js" id="ftscript_m9347070" name="ftscript_m9347070"></scr'+'ipt>');window.fTChecker=window.fTChecker||function(id){if(!id)return false;id=""+id;if(window.hasOwnProperty("ftUtils")){window["ft"+id]=Object.assign({},window.ftUtils.common);window["ft"+id].getBannerConfig(id)}else(function(id){window.setTimeout(function(){window.fTChecker(id)},50)})(id)};window.fTChecker("9347070");
+
+
